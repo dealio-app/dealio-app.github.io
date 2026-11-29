@@ -30,6 +30,8 @@ EXCLUDED = re.compile(
     r"(וויסקי|ויסקי|וודקה|ערק|קוניאק|רום|ג['׳]?ין|טקילה|שמפניה|יין|בירה|אלכוהול|"
     r"ליקר|קמפרי|דניאלס|ג['׳]ק|משקה חריף|אפרול|אוזו|בנדיקטין|ברנדי|סיידר|"
     r"מרלו|קברנה|סוביניון|שרדונה|שאטו|שאבלי|יקב|מבעבע|"
+    r"קפטן מורגן|גלנפידיך|גלנפידיק|גלנמורנגי|גלנמורנג'י|ג['׳]וני ווקר|ג['׳]ק דניאלס|ג['׳]ק דניאל|"
+    r"אבסולוט|סמירנוף|בקרדי|בומביי ספייר|גולדסטאר|מכבי|קרלסברג|הייניקן|גינס|טובורג|סטלה ארטואה|בקס|"
     r"whisky|whiskey|vodka|arak|cognac|brandy|rum|gin|tequila|champagne|wine|beer|liquor|spirits|cocktail|"
     r"aperol|ouzo|benedictine|carlsberg|captain morgan|johnnie walker|macallan|glenfiddich|chivas|jameson|"
     r"absolut|smirnoff|bacardi|beefeater|bombay sapphire|cuervo|patron|moet|veuve|perignon|corona|"
