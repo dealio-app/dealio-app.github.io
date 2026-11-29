@@ -1,0 +1,146 @@
+name: Sync authorized product feed
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check feed configuration
+        id: config
+        env:
+          PRODUCT_FEED_URL: ${{ secrets.PRODUCT_FEED_URL }}
+        run: |
+          if [ -n "$PRODUCT_FEED_URL" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "No authorized feed configured; skipping."
+          fi
+      - name: Download and normalize authorized CSV or JSON feed
+        if: steps.config.outputs.configured == 'true'
+        env:
+          PRODUCT_FEED_URL: ${{ secrets.PRODUCT_FEED_URL }}
+          PRODUCT_FEED_API_KEY: ${{ secrets.PRODUCT_FEED_API_KEY }}
+        run: |
+          python - <<'PY'
+          import csv, json, os, urllib.request, io, re
+          from datetime import datetime, timezone
+
+          url = os.environ["PRODUCT_FEED_URL"]
+          headers = {"User-Agent": "DealioFeedBot/1.1", "Accept": "application/json,text/csv"}
+          key = os.environ.get("PRODUCT_FEED_API_KEY", "")
+          if key:
+              headers["X-API-Key"] = key
+          req = urllib.request.Request(url, headers=headers)
+          with urllib.request.urlopen(req, timeout=60) as response:
+              raw = response.read().decode("utf-8-sig")
+              content_type = response.headers.get("Content-Type", "").lower()
+
+          def first(obj, *names):
+              if not isinstance(obj, dict):
+                  return ""
+              lower = {str(k).strip().lower(): v for k, v in obj.items()}
+              for name in names:
+                  value = lower.get(name.lower())
+                  if value not in (None, ""):
+                      return value
+              return ""
+
+          def number(value):
+              if isinstance(value, (int, float)):
+                  return float(value)
+              text = str(value or "").strip()
+              if not text:
+                  return None
+              text = re.sub(r"[^0-9,.-]", "", text)
+              if "," in text and "." in text:
+                  if text.rfind(",") > text.rfind("."):
+                      text = text.replace(".", "").replace(",", ".")
+                  else:
+                      text = text.replace(",", "")
+              elif "," in text:
+                  tail = text.rsplit(",", 1)[-1]
+                  text = text.replace(",", ".") if len(tail) in (1, 2) else text.replace(",", "")
+              try:
+                  return float(text)
+              except (TypeError, ValueError):
+                  return None
+
+          def normalize(row):
+              title = first(row, "title", "name", "product_name")
+              price = number(first(row, "sale_price", "price", "current_price"))
+              link = first(row, "clickwise_link", "url", "deep_link", "link", "product_url")
+              if not title or not link or not str(link).startswith(("https://", "http://")) or not price or price <= 0:
+                  return None
+
+              availability = str(first(row, "availability", "stock_status")).strip().lower()
+              if availability and availability not in ("in stock", "instock", "in_stock", "available", "במלאי"):
+                  return None
+
+              old = number(first(row, "regular_price", "old_price", "original_price", "was_price"))
+              if old is None and first(row, "sale_price"):
+                  old = number(first(row, "price"))
+
+              merchant = first(row, "seller_name", "merchant_name", "store", "brand")
+              if isinstance(merchant, dict):
+                  merchant = first(merchant, "name")
+              item = {
+                  "title": str(title).strip(),
+                  "price": price,
+                  "currency": str(first(row, "currency") or "ILS").upper(),
+                  "url": str(link).strip(),
+                  "merchant": str(merchant or "חנות"),
+                  "category": str(first(row, "product_type", "category") or ""),
+                  "image": str(first(row, "image_link", "image", "image_url") or ""),
+                  "updated_at": str(first(row, "updated_at", "last_updated") or ""),
+                  "date": str(first(row, "updated_at", "last_updated") or "")
+              }
+              if old and old > price:
+                  item["old_price"] = old
+                  item["discount"] = round((old - price) / old * 100, 1)
+              return item
+
+          try:
+              parsed = json.loads(raw) if ("json" in content_type or raw.lstrip().startswith(("{", "["))) else None
+          except json.JSONDecodeError:
+              parsed = None
+
+          if parsed is not None:
+              if isinstance(parsed, list):
+                  rows = parsed
+              elif isinstance(parsed, dict):
+                  rows = parsed.get("products", parsed.get("items", parsed.get("data", [])))
+                  if isinstance(rows, dict):
+                      rows = rows.get("products", [])
+              else:
+                  rows = []
+          else:
+              rows = list(csv.DictReader(io.StringIO(raw)))
+
+          products = []
+          seen = set()
+          for row in rows if isinstance(rows, list) else []:
+              item = normalize(row)
+              if item and item["url"] not in seen:
+                  products.append(item)
+                  seen.add(item["url"])
+
+          if not products:
+              raise SystemExit("Feed returned no valid products; keeping the previous product list unchanged.")
+
+          with open("data/products.json", "w", encoding="utf-8") as output:
+              json.dump(products, output, ensure_ascii=False, indent=2)
+          print(f"Imported {len(products)} valid products from authorized feed")
+          PY
+      - name: Commit feed changes
+        if: steps.config.outputs.configured == 'true'
+        run: |
+          git config user.name "dealio-feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/products.json
+          git diff --cached --quiet || (git commit -m "Update product feed" && git push)
