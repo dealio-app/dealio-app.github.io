@@ -1,11 +1,10 @@
-name: Sync official retailer offers
+name: Sync Shufersal Online offers
 on:
   push:
     branches: [main]
     paths:
       - ".github/workflows/sync-feed.yml"
       - "scripts/sync_shufersal.py"
-      - "scripts/sync_carrefour.py"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
@@ -23,9 +22,6 @@ jobs:
           python-version: "3.12"
       - name: Fetch and normalize official Shufersal Online files
         run: python scripts/sync_shufersal.py
-      - name: Fetch and merge Carrefour Online offers
-        run: python scripts/sync_carrefour.py
-        continue-on-error: true
       - name: Commit updated offers
         run: |
           git config user.name "dealio-feed-bot"
