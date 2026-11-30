@@ -35,7 +35,7 @@ OUTPUT = ROOT / "data" / "products.json"
 # Exclude alcohol (age-appropriate) and only clearly named categories outside the public food-price feed scope.
 # Common cleaning, hygiene, toiletries, skincare and other consumer goods remain eligible.
 EXCLUDED = re.compile(
-    r"(וויסקי|ויסקי|וודקה|ערק|קוניאק|רום|ג['׳]?ין|טקילה|שמפניה|יין|בירה|אלכוהול|"
+    r"(וויסקי|ויסקי|וודקה|ערק|קוניאק|(?:^|[^א-ת])רום(?:$|[^א-ת])|ג['׳]?ין|טקילה|שמפניה|(?:^|[^א-ת])יין(?:$|[^א-ת])|בירה|אלכוהול|"
     r"ליקר|קמפרי|דניאלס|ג['׳]ק|משקה חריף|אפרול|אוזו|בנדיקטין|ברנדי|סיידר|מרלו|קברנה|סוביניון|שרדונה|שאטו|שאבלי|יקב|מבעבע|"
     r"קפטן מורגן|גלנפידיך|גלנפידיק|גלנמורנגי|גלנמורנג'י|ג['׳]וני ווקר|ג['׳]ק דניאלס|ג['׳]ק דניאל|אבסולוט|סמירנוף|בקרדי|בומביי ספייר|"
     r"גולדסטאר|מכבי|קרלסברג|הייניקן|גינס|טובורג|סטלה ארטואה|בקס|whisky|whiskey|vodka|arak|cognac|brandy|rum|gin|tequila|champagne|wine|beer|liquor|spirits|cocktail|"
@@ -45,8 +45,8 @@ EXCLUDED = re.compile(
     r"מייק.?אפ|איפור|מסקרה|צללית|שפתון|סומק|אייליינר|קונסילר|פודרה|מוצרי איפור|lipstick|mascara|eyeshadow|foundation|blush|eyeliner|"
     r"תרופה|תרופות|מרשם|תכשיר רפואי|תכשירים רפואיים|"
     r"מוצרי חשמל|מוצר חשמלי|טלוויז|טלויז|שואב אבק|מיקסר|בלנדר|נינג.?ה חכם|טוסטר|קומקום|מכונת כביסה|מקרר|מיקרוגל|תנור|מדיח|רמקול|אוזניות|טלפון|מחשב|טאבלט|שעון חכם|מנקה חלונות חשמלי|מגהץ|פן|מייבש שיער|מכונת תספורת|מכונת גילוח|כיריים|מזגן|אייר פרייר|מדפסת|מנורת|נורת לד|פנס|"
-    r"שמיכה|ציפה|סדין|בגד|חולצה|נעליים|גרביים|טקסטיל|הנעלה|שמלה|שמלות|מכנס|מעיל|כפכף|סנדל|תכשיט|שרשרת|צמיד|עגילים|טבעת|משקפ|עדשות מגע|צעצוע|משחק|לגו|ציוד משרדי|עטים?|עפרונות?|מחברת|קלסר|ספר\b|עיתון|תיק\b|ארנק|"
-    r"כלי בית|רהיט|ריהוט|כיסא|כסא|שולחן|קערה|צלחת|צלחות|כוסות חד|מחבת|סיר\b|פח פדל|ארונית|ארון\b|שמשיה|מנגל|עגלת קמפינג|כירת גז)",
+    r"שמיכה|ציפה|סדין|בגד|חולצה|נעליים|גרביים|טקסטיל|הנעלה|שמלה|שמלות|מכנס|מעיל|כפכף|סנדל|תכשיט|שרשרת|צמיד|עגילים|טבעת|משקפ|עדשות מגע|צעצוע|משחק|לגו|ציוד משרדי|עטים?|עפרונות?|מחברת|קלסר|ספר\b|עיתון|(?:^|[^א-ת])תיק(?:$|[^א-ת])|ארנק|"
+    r"כלי בית|רהיט|ריהוט|כיסא|כסא|שולחן|קערה|צלחת|צלחות|כוסות חד|מחבת|(?:^|[^א-ת])סיר(?:$|[^א-ת])|פח פדל|ארונית|ארון\b|שמשיה|מנגל|עגלת קמפינג|כירת גז)",
     re.IGNORECASE,
 )
 
@@ -299,7 +299,8 @@ def main() -> None:
         if product is None:
             continue
         title = text(product, "ItemName")
-        if not title or EXCLUDED.search(title):
+        promo_text = text(promotion, "PromotionDescription")
+        if not title or EXCLUDED.search(f"{title} {promo_text}"):
             continue
 
         sale_price = decimal(offer, "DiscountedPrice")
@@ -324,7 +325,7 @@ def main() -> None:
             "date": starts.isoformat(),
             "updated_at": max(price_time, promo_time).replace(tzinfo=TZ).isoformat(),
             "promo_end": ends.isoformat(),
-            "promotion": text(promotion, "PromotionDescription"),
+            "promotion": promo_text,
             "source": SOURCE_PAGE,
         }
         current = offers.get(key)
