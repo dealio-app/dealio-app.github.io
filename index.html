@@ -79,31 +79,62 @@ footer a{color:#654bcf;font-weight:700}
 a:focus-visible,button:focus-visible{outline:3px solid #9b89f0;outline-offset:3px}
 @media(max-width:700px){header{padding:14px 18px}main{padding:14px 16px}.hero{min-height:0;margin:18px 0 24px;border-radius:22px;padding:38px 23px}.hero:before{left:-245px;opacity:.7}.hero:after{left:4%;bottom:8%;width:70px;height:70px}.hero p{font-size:16px;max-width:100%}.controls{grid-template-columns:1fr 1fr;padding:8px}.controls input{grid-column:1/-1}.meta{gap:12px;align-items:flex-start;flex-direction:column}.grid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}.photo{height:124px}.details{padding:13px;gap:9px}.price{font-size:21px}.buy{padding:11px 8px;font-size:13px}.fav{min-width:42px}footer{padding:22px 16px 32px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+.photo{position:relative}
+.photo-credit{position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:7px;background:rgba(255,255,255,.94);color:#51447f;font-size:10px;font-weight:700;text-decoration:none;box-shadow:0 1px 5px rgba(20,15,45,.16)}
+.compare-section{margin:38px 0 12px;padding:clamp(22px,4vw,38px);border:1px solid #e2dcfa;border-radius:24px;background:linear-gradient(120deg,#fff,#f0edff);box-shadow:0 12px 32px rgba(38,29,78,.06)}
+.compare-section h2{margin:0 0 9px;font-size:clamp(24px,4vw,34px);color:#25213e}
+.compare-section p{color:#68708a;line-height:1.7;margin:8px 0}
+.compare-form{display:flex;gap:10px;margin:18px 0 8px}
+.compare-form input{flex:1;min-width:0;background:#fff}
+.compare-form button{border:0;border-radius:11px;padding:12px 18px;background:#7255e8;color:#fff;font-weight:800;cursor:pointer}
+.compare-source{display:inline-block;margin-top:10px;color:#6047cb;font-weight:800}
+@media(max-width:600px){.compare-form{flex-direction:column}.compare-form button{width:100%}}
+
+.compare-results{display:grid;gap:12px;margin-top:18px}
+.compare-product{background:#fff;border:1px solid #e6e2f1;border-radius:15px;padding:16px}
+.compare-product h3{margin:0 0 5px;color:#24213c;font-size:18px}
+.compare-product small,.compare-offer-meta{color:#747b90;font-size:12px;line-height:1.6}
+.compare-offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;margin:12px 0}
+.compare-offer{padding:10px;border:1px solid #ece9f5;border-radius:10px}
+.compare-offer strong{display:block;color:#1f1c38;font-size:18px;margin-top:4px}
+.compare-results a{color:#6047cb;font-weight:700}
 </style>
 </head>
 <body>
-<header><div class="logo">Deal<span>io</span></div><nav><a href="#deals">כל הדילים</a><a href="disclosure.html">גילוי נאות</a><a href="privacy.html">פרטיות</a></nav></header>
+<header><div class="logo">Deal<span>io</span></div><nav><a href="#deals">כל הדילים</a><a href="#compare">השוואת רשתות</a><a href="disclosure.html">גילוי נאות</a><a href="privacy.html">פרטיות</a></nav></header>
 <main>
 <section class="hero"><div class="eyebrow">פחות לחפש. יותר למצוא.</div><h1>דילים טובים,<br>במקום אחד.</h1><p>Dealio מרכז מבצעים ומוצרים מעניינים כדי שיהיה קל יותר להשוות ולמצוא קנייה משתלמת. המחירים והזמינות עשויים להשתנות באתרי החנויות.</p><a class="hero-link" href="#deals">לצפייה בדילים <span aria-hidden="true">←</span></a></section>
 <section id="deals">
 <div class="controls"><input id="search" type="search" placeholder="מה מחפשים היום?"><select id="sort"><option value="new">החדשים ביותר</option><option value="discount">ההנחה הגבוהה</option><option value="low">מחיר: מהנמוך לגבוה</option><option value="high">מחיר: מהגבוה לנמוך</option></select><select id="category"><option value="">כל הקטגוריות</option></select></div>
 <div class="categories" id="chips"></div><div class="meta"><span id="count">טוען דילים…</span><span id="feed-status">מקור: שופרסל ONLINE • הנתונים מתעדכנים אוטומטית</span></div><div class="grid" id="products"></div>
 </section>
+<section class="compare-section" id="compare">
+<h2>בדיקת מחיר גם ברשתות נוספות</h2>
+<p>חפשו לפי שם מוצר או ברקוד כדי להשוות מחירים מדווחים בין רשתות וסניפים במאגר SalSmart, שמבוסס על קובצי שקיפות מחירים ציבוריים. הכיסוי משתנה ואינו מבטיח שהמוצר במלאי או שהמחיר הוא הזול בישראל.</p>
+<form class="compare-form" action="https://salsmart.com/compare" method="get" target="_blank" rel="noopener noreferrer">
+<input type="search" name="q" maxlength="80" required autocomplete="off" aria-label="שם מוצר או ברקוד להשוואה" placeholder="שם מוצר או ברקוד, למשל חלב">
+<button type="submit">השוואה ברשתות</button>
+</form>
+בלחיצה נשלח ל־SalSmart שם המוצר או הברקוד בלבד. התוצאות יציגו מחירים, סניפים ותאריכי המקור כאשר הם זמינים; הן אינן אישור למלאי.
+<div id="compare-results" class="compare-results" aria-live="polite"></div><a class="compare-source" href="https://salsmart.com/agents" target="_blank" rel="noopener noreferrer">איך נתוני ההשוואה נאספים ומתי עודכנו ↗</a>
+</section>
 </main>
-<footer>Dealio הוא אתר מידע והשוואה. מחירים ומבצעים מבוססים על קובצי שקיפות המחירים הרשמיים של <a href="https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&amp;storeId=0" target="_blank" rel="noopener noreferrer">שופרסל</a>; המחיר, המלאי ותנאי המבצע עשויים להשתנות. כדאי לבדוק את הפרטים באתר שופרסל לפני רכישה.<br>קישורים עשויים להיות קישורי שותפים בעתיד, אם יצטרף לאתר שותף מתאים.<br><a href="terms.html">תנאי שימוש</a><a href="privacy.html">מדיניות פרטיות</a><a href="disclosure.html">גילוי נאות</a></footer>
+<footer>Dealio הוא אתר מידע והשוואה. מחירים ומבצעים מבוססים על קובצי שקיפות המחירים הרשמיים של <a href="https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&amp;storeId=0" target="_blank" rel="noopener noreferrer">שופרסל</a>; המחיר, המלאי ותנאי המבצע עשויים להשתנות. כדאי לבדוק את הפרטים באתר שופרסל לפני רכישה.<br>חלק מתמונות המוצרים מגיעות מ־Open Food Facts. הקרדיט וקישור המקור מוצגים לצד כל תמונה; המידע והתמונות ניתנים לפי רישיונות המאגר והתמונה.<br>ההשוואה החיצונית מתבצעת דרך SalSmart ואינה אישור למלאי.<br>קישורים עשויים להיות קישורי שותפים בעתיד, אם יצטרף לאתר שותף מתאים.<br><a href="terms.html">תנאי שימוש</a><a href="privacy.html">מדיניות פרטיות</a><a href="disclosure.html">גילוי נאות</a></footer>
 <script>
 const $=s=>document.querySelector(s);let all=[],active='';
 const money=(n,currency='ILS')=>{try{return new Intl.NumberFormat('he-IL',{style:'currency',currency:currency||'ILS',maximumFractionDigits:2}).format(Number(n))}catch{return String(n)}};
 function safeUrl(v){try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u.href:'#'}catch{return '#'}}
+function safeImageUrl(v){try{const u=new URL(v);return u.protocol==='https:'&&u.hostname==='images.openfoodfacts.org'?u.href:''}catch{return ''}}
 function render(){
  const q=$('#search').value.trim().toLowerCase(),cat=$('#category').value,sort=$('#sort').value;
- const blocked=/(וויסקי|ויסקי|וודקה|ערק|קוניאק|רום|ג['׳]?ין|טקילה|שמפניה|יין|בירה|אלכוהול|ליקר|קמפרי|דניאלס|ג['׳]ק|משקה חריף|אפרול|אוזו|מרלו|קברנה|סוביניון|שרדונה|שאטו|בושם|בשמים|אדט|אדפ|אדק|מי בושם|או דה|eau de|perfume|parfum|cologne|מייק.?אפ|איפור|מסקרה|צללית|שפתון|סומק|אייליינר|קונסילר|מוצרי איפור|תכשיר|תרופה|מרשם|ויטמין|מולטי.?ויטמין|תוסף תזונה|כמוסות|טבליות|טלוויז|טלויז|שואב אבק|מיקסר|בלנדר|טוסטר|קומקום|מכונת כביסה|מקרר|מיקרוגל|תנור|מדיח|רמקול|אוזניות|טלפון|מחשב|טאבלט|שעון חכם|שמיכה|ציפה|סדין|חולצה|נעליים|גרביים|טקסטיל|תכשיט|משקפ|צעצוע|לגו|מחברת|ספרי לימוד|עיתון|ארנק|תיק גב|תיק צד|תיק איפור|מחבת|צלחות|כוסות|כלי בית|ארונית|שמשיה|מנגל|עגלת קמפינג|כירת גז|סוללות|מנקה חלונות חשמלי)/i;
+ const blocked=/(וויסקי|ויסקי|וודקה|ערק|קוניאק|רום|ג['׳]?ין|טקילה|שמפניה|יין|בירה|אלכוהול|ליקר|קמפרי|דניאלס|ג['׳]ק|משקה חריף|אפרול|אוזו|מרלו|קברנה|סוביניון|שרדונה|שאטו|גולדסטאר|מכבי|קרלסברג|הייניקן|גינס|טובורג|סטלה ארטואה|בקס|whisky|whiskey|vodka|arak|cognac|brandy|rum|gin|tequila|champagne|wine|beer|liquor|spirits|cocktail|aperol|ouzo|carlsberg|heineken|guinness|tuborg|goldstar|maccabee|baileys|jagermeister|malibu|kahlua|strongbow|בושם|בשמים|מי בושם|אדט|אדפ|אדק|או דה|eau de|perfume|parfum|cologne|מייק.?אפ|איפור|מסקרה|צללית|שפתון|סומק|אייליינר|קונסילר|פודרה|lipstick|mascara|eyeshadow|foundation|blush|eyeliner|תרופה|תרופות|מרשם|תכשיר רפואי|תכשירים רפואיים|מוצרי חשמל|מוצר חשמלי|טלוויז|טלויז|שואב אבק|מיקסר|בלנדר|טוסטר|קומקום|מכונת כביסה|מקרר|מיקרוגל|תנור|מדיח|רמקול|אוזניות|טלפון|מחשב|טאבלט|שעון חכם|מנקה חלונות חשמלי|מגהץ|פן|מייבש שיער|מכונת תספורת|מכונת גילוח|כיריים|מזגן|אייר פרייר|מדפסת|מנורת|נורת לד|פנס|שמיכה|ציפה|סדין|בגד|חולצה|נעליים|גרביים|טקסטיל|הנעלה|שמלה|שמלות|מכנס|מעיל|כפכף|סנדל|תכשיט|שרשרת|צמיד|עגילים|טבעת|משקפ|עדשות מגע|צעצוע|משחק|לגו|ציוד משרדי|עטים?|עפרונות?|מחברת|קלסר|ספר\b|עיתון|תיק\b|ארנק|כלי בית|רהיט|ריהוט|כיסא|כסא|שולחן|קערה|צלחת|צלחות|כוסות חד|מחבת|סיר\b|פח פדל|ארונית|ארון\b|שמשיה|מנגל|עגלת קמפינג|כירת גז)/i
  let items=all.filter(p=>{const text=[p.title,p.promotion,p.category].map(x=>String(x||'')).join(' ');const validId=/^shufersal-\d+-\d+$/.test(p.id||'');const validUrl=/^https:\/\/www\.shufersal\.co\.il\/online\/he\/search\?text=\d+$/.test(p.url||'');const validPrice=Number(p.price)>0&&Number(p.old_price)>Number(p.price);const current=!p.promo_end||Date.parse(p.promo_end)>=Date.now();return validId&&validUrl&&validPrice&&current&&!blocked.test(text)&&(!q||[p.title,p.merchant,p.category].join(' ').toLowerCase().includes(q))&&(!cat||p.category===cat)&&(!active||p.category===active)});
  items.sort((a,b)=>sort==='low'?a.price-b.price:sort==='high'?b.price-a.price:sort==='discount'?(b.discount||0)-(a.discount||0):new Date(b.date||0)-new Date(a.date||0));
  $('#count').textContent=`${items.length} דילים`;$('#products').innerHTML='';
  if(!items.length){$('#products').innerHTML='<div class="empty">לא נמצאו כרגע מבצעים פשוטים ומאומתים להצגה. הרשימה מתעדכנת אוטומטית כששופרסל מפרסמת קבצים חדשים.</div>';return}
  for(const p of items){const card=document.createElement('article');card.className='card';const photo=document.createElement('div');photo.className='photo';
- if(p.image){const img=document.createElement('img');img.src=safeUrl(p.image);img.alt=p.title;img.loading='lazy';img.onerror=()=>{photo.classList.remove('has-image');photo.textContent='תמונה לא זמינה'};photo.classList.add('has-image');photo.append(img)}else photo.textContent='תמונה לא זמינה';
+ if(safeImageUrl(p.image)){const img=document.createElement('img');img.src=safeImageUrl(p.image);img.alt=p.title;img.loading='lazy';img.onerror=()=>{photo.classList.remove('has-image');photo.replaceChildren();photo.textContent='תמונה לא זמינה'};photo.classList.add('has-image');const credit=document.createElement('a');credit.className='photo-credit';credit.href=safeUrl(p.image_source||'https://world.openfoodfacts.org/');credit.target='_blank';credit.rel='noopener noreferrer';credit.textContent='Open Food Facts · CC BY-SA';photo.append(img,credit)}else photo.textContent='תמונה לא זמינה';
  const details=document.createElement('div');details.className='details';const merchant=document.createElement('div');merchant.className='merchant';merchant.textContent=p.merchant||'חנות';const name=document.createElement('div');name.className='name';name.textContent=p.title;const expiry=document.createElement('div');expiry.className='offer-expiry';expiry.textContent=p.promo_end?'בתוקף עד: '+new Intl.DateTimeFormat('he-IL').format(new Date(p.promo_end)):'';
  const prices=document.createElement('div');prices.className='prices';const price=document.createElement('span');price.className='price';price.textContent=money(p.price,p.currency);prices.append(price);
  if(p.old_price&&Number(p.old_price)>Number(p.price)){const old=document.createElement('span');old.className='old';old.textContent=money(p.old_price,p.currency);prices.append(old)}
@@ -112,5 +143,47 @@ function render(){
 }
 fetch('data/products.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(data=>{all=Array.isArray(data)?data:[];const lastUpdate=all.map(p=>p.updated_at||'').filter(Boolean).sort().pop();$('#feed-status').textContent=all.length?'מקור: שופרסל ONLINE • עודכן '+(lastUpdate?new Intl.DateTimeFormat('he-IL',{dateStyle:'short',timeStyle:'short'}).format(new Date(lastUpdate)):''):'אין כרגע מבצעים פשוטים ומאומתים';const cats=[...new Set(all.map(p=>p.category).filter(Boolean))];for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=c;$('#category').append(o);const b=document.createElement('button');b.className='chip';b.textContent=c;b.onclick=()=>{active=active===c?'':c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.textContent===active));render()};$('#chips').append(b)}}).catch(()=>{all=[];$('#feed-status').textContent='עדכון המבצעים לא זמין כרגע'}).finally(render);
 ['search','sort','category'].forEach(id=>$('#'+id).addEventListener('input',render));
+
+const compareForm=$('#compare-form'),compareResults=$('#compare-results');let lastCompareAt=0;
+function formatCompareDate(value){if(!value)return 'לא דווח';const d=new Date(value);return Number.isNaN(d.getTime())?'לא דווח':new Intl.DateTimeFormat('he-IL',{dateStyle:'short',timeStyle:'short'}).format(d)}
+compareForm.addEventListener('submit',async event=>{
+ event.preventDefault();
+ const query=$('#compare-query').value.trim(),submit=compareForm.querySelector('button');
+ if(!query)return;
+ const now=Date.now();
+ if(now-lastCompareAt<5000){compareResults.textContent='אפשר לבצע חיפוש נוסף בעוד כמה שניות.';return}
+ lastCompareAt=now;submit.disabled=true;compareResults.textContent='מחפש מחירים ברשתות…';
+ const compareUrl='https://salsmart.com/compare?q='+encodeURIComponent(query);
+ try{
+  const endpoint='https://salsmart.com/api/product-search?'+new URLSearchParams({q:query,limit:'5'});
+  const response=await fetch(endpoint,{headers:{Accept:'application/json'},credentials:'omit',cache:'no-store'});
+  if(!response.ok)throw new Error('search unavailable');
+  const result=await response.json(),products=Array.isArray(result.products)?result.products:[];
+  compareResults.replaceChildren();
+  if(!products.length){const msg=document.createElement('p');msg.textContent='לא נמצאו התאמות במאגר.';compareResults.append(msg)}
+  for(const product of products){
+   const card=document.createElement('article');card.className='compare-product';
+   const title=document.createElement('h3');title.textContent=product.name||'מוצר ללא שם';
+   const barcode=document.createElement('small');barcode.textContent=[product.manufacturer,product.barcode?'ברקוד '+product.barcode:''].filter(Boolean).join(' · ');
+   const offers=document.createElement('div');offers.className='compare-offers';
+   const list=Array.isArray(product.offers)?product.offers.filter(o=>Number(o.price)>0).slice().sort((a,b)=>Number(a.price)-Number(b.price)).slice(0,4):[];
+   for(const offer of list){
+    const item=document.createElement('div');item.className='compare-offer';
+    const where=document.createElement('div');where.textContent=[offer.chain_name,offer.store_name,offer.store_city].filter(Boolean).join(' · ');
+    const price=document.createElement('strong');price.textContent=money(offer.price,'ILS');
+    const meta=document.createElement('div');meta.className='compare-offer-meta';meta.textContent='מחיר השתנה: '+formatCompareDate(offer.update_date)+' · קובץ פורסם: '+formatCompareDate(offer.source_published_at);
+    item.append(where,price,meta);offers.append(item)
+   }
+   const source=document.createElement('a');source.href=compareUrl;source.target='_blank';source.rel='noopener noreferrer';source.textContent='מקור ותוצאות מלאות ב־SalSmart ↗';
+   card.append(title,barcode,offers,source);compareResults.append(card)
+  }
+  if(!products.length){const source=document.createElement('a');source.href=compareUrl;source.target='_blank';source.rel='noopener noreferrer';source.textContent='לפתוח את ההשוואה ב־SalSmart';compareResults.append(source)}
+ }catch{
+  compareResults.replaceChildren();
+  const message=document.createElement('p');message.textContent='החיפוש המוטמע אינו זמין כרגע.';
+  const fallback=document.createElement('a');fallback.href=compareUrl;fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='להמשיך להשוואה ב־SalSmart ↗';
+  compareResults.append(message,fallback)
+ }finally{submit.disabled=false}
+});
 </script>
 </body></html>
