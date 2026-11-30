@@ -26,12 +26,65 @@ input,select{background:var(--panel);border:1px solid var(--line);border-radius:
 footer{max-width:1100px;margin:50px auto 0;padding:25px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.8}
 footer a{color:#c6bbff;margin-inline-end:14px}
 @media(max-width:650px){header{align-items:flex-start;flex-direction:column}.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/-1}nav a{margin-inline-start:0;margin-inline-end:14px}}
+
+/* Dealio visual refresh */
+:root{--bg:#f5f3ff;--panel:#fff;--muted:#69718a;--text:#1c1b31;--accent:#7255e8;--line:#e6e2f1}
+body{background:radial-gradient(ellipse at 82% 0,#e8e2ff 0,transparent 34%),var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:20;max-width:none;padding:17px max(20px,calc((100vw - 1180px)/2));background:rgba(248,247,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,215,238,.8)}
+.logo{font-size:29px;color:#24203d;letter-spacing:-1.4px}
+.logo span{color:var(--accent)}
+nav a{color:#5b6078;font-weight:700;margin-inline-start:22px;transition:color .18s}
+nav a:hover{color:var(--accent)}
+main{max-width:1180px;padding:18px 24px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:330px;margin:30px 0 34px;padding:clamp(38px,7vw,78px) clamp(24px,7vw,82px);border:1px solid #e2dcfa;border-radius:30px;background:linear-gradient(120deg,#fff 0%,#fbfaff 48%,#eee9ff 100%);box-shadow:0 20px 50px rgba(62,46,124,.09)}
+.hero:before{content:"";position:absolute;z-index:-1;left:-75px;top:-130px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle at center,rgba(130,100,235,.18) 0 26%,transparent 27% 36%,rgba(130,100,235,.12) 37% 38%,transparent 39% 53%,rgba(130,100,235,.09) 54% 55%,transparent 56%);pointer-events:none}
+.hero:after{content:"";position:absolute;z-index:-1;left:12%;bottom:18%;width:115px;height:115px;border-radius:34px;transform:rotate(-16deg);background:linear-gradient(140deg,rgba(146,122,240,.19),rgba(255,255,255,.75));border:1px solid rgba(129,102,226,.18);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#6448d4;background:#eee9ff;border:1px solid #e3dcff;border-radius:999px;padding:8px 13px}
+.hero h1{max-width:650px;color:#1d1b35;font-size:clamp(38px,6vw,64px);line-height:1.08;letter-spacing:-1.3px;margin:20px 0 12px}
+.hero p{color:#626982;font-size:18px;max-width:590px;line-height:1.7;margin:0}
+.hero-link{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:13px 20px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;box-shadow:0 8px 20px rgba(114,85,232,.22);transition:transform .18s,box-shadow .18s}
+.hero-link:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(114,85,232,.3)}
+#deals{scroll-margin-top:90px}
+.controls{grid-template-columns:minmax(220px,1fr) auto auto;gap:10px;margin:0 0 16px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 7px 22px rgba(38,29,78,.05)}
+input,select{background:#fbfaff;border:1px solid #e5e1f0;border-radius:11px;color:var(--text);transition:border-color .18s,box-shadow .18s}
+input:focus,select:focus{outline:none;border-color:#947ef0;box-shadow:0 0 0 3px rgba(114,85,232,.13)}
+.categories{margin:16px 0 18px}
+.chip{background:#fff;border-color:#e3dfef;color:#626982;font-weight:700;transition:all .18s}
+.chip:hover{border-color:#b8aaf2;color:#5a43c0}
+.chip.active{background:#eee9ff;border-color:#c9bcff;color:#5a43c0}
+.meta{align-items:center;margin:14px 2px 12px;color:#70768d}
+.grid{gap:18px}
+.card{background:#fff;border:1px solid #e8e5f1;border-radius:18px;box-shadow:0 5px 18px rgba(34,26,72,.06);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#d5cdf3;box-shadow:0 14px 28px rgba(34,26,72,.11)}
+.photo{height:150px;background:linear-gradient(140deg,#f5f2ff,#eeebf8 65%,#e8e5f4);color:#77718d;font-size:13px}
+.photo:not(.has-image):before{content:"🛍️";display:block;font-size:34px;line-height:1;opacity:.78;margin-bottom:-26px}
+.photo img{transition:transform .35s}
+.card:hover .photo img{transform:scale(1.035)}
+.details{padding:16px;gap:11px}
+.merchant{display:inline-flex;align-self:flex-start;background:#f0ecff;color:#6448d4;border-radius:999px;padding:5px 9px;font-weight:800}
+.name{color:#25243b;min-height:44px;font-size:15px}
+.offer-expiry{color:#7a8096}
+.prices{gap:9px;flex-wrap:wrap}
+.price{color:#1f1c38;font-size:24px}
+.old{color:#9a9db0}
+.discount{background:#e7f7f0;color:#14805f;border-radius:999px;padding:6px 9px}
+.actions{gap:9px;margin-top:4px}
+.buy,.fav{border-radius:11px;transition:filter .18s,transform .18s}
+.buy{background:var(--accent);color:#fff;padding:12px}
+.buy:hover,.fav:hover{filter:brightness(.96);transform:translateY(-1px)}
+.fav{background:#f3f0ff;color:#684ed3;min-width:44px;font-size:18px}
+.empty{padding:52px 20px;background:#fff;border:1px dashed #d5cdef;border-radius:18px;color:#686f86}
+footer{max-width:1180px;margin:54px auto 0;padding:28px 24px 38px;border-top:1px solid #e3dfef;color:#71778c}
+footer a{color:#654bcf;font-weight:700}
+a:focus-visible,button:focus-visible{outline:3px solid #9b89f0;outline-offset:3px}
+@media(max-width:700px){header{padding:14px 18px}main{padding:14px 16px}.hero{min-height:0;margin:18px 0 24px;border-radius:22px;padding:38px 23px}.hero:before{left:-245px;opacity:.7}.hero:after{left:4%;bottom:8%;width:70px;height:70px}.hero p{font-size:16px;max-width:100%}.controls{grid-template-columns:1fr 1fr;padding:8px}.controls input{grid-column:1/-1}.meta{gap:12px;align-items:flex-start;flex-direction:column}.grid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}.photo{height:124px}.details{padding:13px;gap:9px}.price{font-size:21px}.buy{padding:11px 8px;font-size:13px}.fav{min-width:42px}footer{padding:22px 16px 32px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="logo">Deal<span>io</span></div><nav><a href="#deals">כל הדילים</a><a href="disclosure.html">גילוי נאות</a><a href="privacy.html">פרטיות</a></nav></header>
 <main>
-<section class="hero"><div class="eyebrow">פחות לחפש. יותר למצוא.</div><h1>דילים טובים,<br>במקום אחד.</h1><p>Dealio מרכז מבצעים ומוצרים מעניינים כדי שיהיה קל יותר להשוות ולמצוא קנייה משתלמת. המחירים והזמינות עשויים להשתנות באתרי החנויות.</p></section>
+<section class="hero"><div class="eyebrow">פחות לחפש. יותר למצוא.</div><h1>דילים טובים,<br>במקום אחד.</h1><p>Dealio מרכז מבצעים ומוצרים מעניינים כדי שיהיה קל יותר להשוות ולמצוא קנייה משתלמת. המחירים והזמינות עשויים להשתנות באתרי החנויות.</p><a class="hero-link" href="#deals">לצפייה בדילים <span aria-hidden="true">←</span></a></section>
 <section id="deals">
 <div class="controls"><input id="search" type="search" placeholder="מה מחפשים היום?"><select id="sort"><option value="new">החדשים ביותר</option><option value="discount">ההנחה הגבוהה</option><option value="low">מחיר: מהנמוך לגבוה</option><option value="high">מחיר: מהגבוה לנמוך</option></select><select id="category"><option value="">כל הקטגוריות</option></select></div>
 <div class="categories" id="chips"></div><div class="meta"><span id="count">טוען דילים…</span><span id="feed-status">מקור: שופרסל ONLINE • הנתונים מתעדכנים אוטומטית</span></div><div class="grid" id="products"></div>
@@ -50,7 +103,7 @@ function render(){
  $('#count').textContent=`${items.length} דילים`;$('#products').innerHTML='';
  if(!items.length){$('#products').innerHTML='<div class="empty">לא נמצאו כרגע מבצעים פשוטים ומאומתים להצגה. הרשימה מתעדכנת אוטומטית כששופרסל מפרסמת קבצים חדשים.</div>';return}
  for(const p of items){const card=document.createElement('article');card.className='card';const photo=document.createElement('div');photo.className='photo';
- if(p.image){const img=document.createElement('img');img.src=safeUrl(p.image);img.alt=p.title;img.loading='lazy';img.onerror=()=>photo.textContent='תמונה לא זמינה';photo.append(img)}else photo.textContent='תמונה לא זמינה';
+ if(p.image){const img=document.createElement('img');img.src=safeUrl(p.image);img.alt=p.title;img.loading='lazy';img.onerror=()=>{photo.classList.remove('has-image');photo.textContent='תמונה לא זמינה'};photo.classList.add('has-image');photo.append(img)}else photo.textContent='תמונה לא זמינה';
  const details=document.createElement('div');details.className='details';const merchant=document.createElement('div');merchant.className='merchant';merchant.textContent=p.merchant||'חנות';const name=document.createElement('div');name.className='name';name.textContent=p.title;const expiry=document.createElement('div');expiry.className='offer-expiry';expiry.textContent=p.promo_end?'בתוקף עד: '+new Intl.DateTimeFormat('he-IL').format(new Date(p.promo_end)):'';
  const prices=document.createElement('div');prices.className='prices';const price=document.createElement('span');price.className='price';price.textContent=money(p.price,p.currency);prices.append(price);
  if(p.old_price&&Number(p.old_price)>Number(p.price)){const old=document.createElement('span');old.className='old';old.textContent=money(p.old_price,p.currency);prices.append(old)}
