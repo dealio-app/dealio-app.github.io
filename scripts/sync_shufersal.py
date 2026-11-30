@@ -41,7 +41,7 @@ EXCLUDED = re.compile(
     r"גולדסטאר|מכבי|קרלסברג|הייניקן|גינס|טובורג|סטלה ארטואה|בקס|whisky|whiskey|vodka|arak|cognac|brandy|rum|gin|tequila|champagne|wine|beer|liquor|spirits|cocktail|"
     r"aperol|ouzo|benedictine|carlsberg|captain morgan|johnnie walker|macallan|glenfiddich|chivas|jameson|absolut|smirnoff|bacardi|beefeater|bombay sapphire|cuervo|patron|moet|veuve|perignon|corona|"
     r"heineken|guinness|tuborg|goldstar|maccabee|baileys|jagermeister|malibu|kahlua|strongbow|chateau|merlot|cabernet|sauvignon|chardonnay|"
-    r"בושם|בשמים|מי בושם|אדט|אדפ|אדק|או דה|eau de|perfume|parfum|cologne|"
+    r"בושם|בשמים|מי בושם|אדט|אדפ|אדק|א\.?\s*ד\.?\s*[טפ]\.?|פרפיום|פרפיום|או דה|eau de|perfume|parfum|cologne|fragrance|\bedp\b|\bedt\b|"
     r"מייק.?אפ|איפור|מסקרה|צללית|שפתון|סומק|אייליינר|קונסילר|פודרה|מוצרי איפור|lipstick|mascara|eyeshadow|foundation|blush|eyeliner|"
     r"תרופה|תרופות|מרשם|תכשיר רפואי|תכשירים רפואיים|"
     r"מוצרי חשמל|מוצר חשמלי|טלוויז|טלויז|שואב אבק|מיקסר|בלנדר|נינג.?ה חכם|טוסטר|קומקום|מכונת כביסה|מקרר|מיקרוגל|תנור|מדיח|רמקול|אוזניות|טלפון|מחשב|טאבלט|שעון חכם|מנקה חלונות חשמלי|מגהץ|פן|מייבש שיער|מכונת תספורת|מכונת גילוח|כיריים|מזגן|אייר פרייר|מדפסת|מנורת|נורת לד|פנס|"
