@@ -26,23 +26,23 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "products.json"
 
 # Exclude alcohol and product classes excluded from the price transparency law.
+# Keep only product classes included in the statutory transparency feed.
+# The current Shufersal source is a food-retailer feed; omit legally excluded
+# categories such as perfume, makeup, preparations, electronics, clothing,
+# optics, toys, office supplies and household goods.
 EXCLUDED = re.compile(
     r"(וויסקי|ויסקי|וודקה|ערק|קוניאק|רום|ג['׳]?ין|טקילה|שמפניה|יין|בירה|אלכוהול|"
-    r"ליקר|קמפרי|דניאלס|ג['׳]ק|משקה חריף|אפרול|אוזו|בנדיקטין|ברנדי|סיידר|"
-    r"מרלו|קברנה|סוביניון|שרדונה|שאטו|שאבלי|יקב|מבעבע|"
-    r"קפטן מורגן|גלנפידיך|גלנפידיק|גלנמורנגי|גלנמורנג'י|ג['׳]וני ווקר|ג['׳]ק דניאלס|ג['׳]ק דניאל|"
-    r"אבסולוט|סמירנוף|בקרדי|בומביי ספייר|גולדסטאר|מכבי|קרלסברג|הייניקן|גינס|טובורג|סטלה ארטואה|בקס|"
-    r"whisky|whiskey|vodka|arak|cognac|brandy|rum|gin|tequila|champagne|wine|beer|liquor|spirits|cocktail|"
-    r"aperol|ouzo|benedictine|carlsberg|captain morgan|johnnie walker|macallan|glenfiddich|chivas|jameson|"
-    r"absolut|smirnoff|bacardi|beefeater|bombay sapphire|cuervo|patron|moet|veuve|perignon|corona|"
-    r"heineken|guinness|tuborg|goldstar|maccabee|baileys|jagermeister|malibu|kahlua|strongbow|"
-    r"chateau|merlot|cabernet|sauvignon|chardonnay|"
-    r"טלוויז|טלויז|שואב אבק|מיקסר|בלנדר|נינג'ה|טוסטר|קומקום|מכונת כביסה|מקרר|"
-    r"מיקרוגל|תנור|מדיח|רמקול|אוזניות|טלפון|מחשב|טאבלט|שעון חכם|"
-    r"שמיכה|ציפה|סדין|בגד|חולצה|נעליים|גרביים|טקסטיל|תכשיט|משקפ|צעצוע|לגו|"
-    r"עט\b|מחברת|ספר\b|עיתון|תיק\b|סיר\b|מחבת|כלי בית|קערה|צלחות|כוסות חד|"
-    r"פח פדל|ארונית|ארון\b|שמשיה|מנגל|עגלת קמפינג|כירת גז|סוללות|"
-    r"ויטמין|מולטי.?ויטמין|תוסף תזונה|כמוסות|טבליות|קולגן|מד חום|מד רווי חמצן)",
+    r"ליקר|קמפרי|דניאלס|ג['׳]ק|משקה חריף|אפרול|אוזו|בנדיקטין|ברנדי|סיידר|מרלו|קברנה|סוביניון|שרדונה|שאטו|שאבלי|יקב|מבעבע|"
+    r"קפטן מורגן|גלנפידיך|גלנפידיק|גלנמורנגי|גלנמורנג'י|ג['׳]וני ווקר|ג['׳]ק דניאלס|ג['׳]ק דניאל|אבסולוט|סמירנוף|בקרדי|בומביי ספייר|"
+    r"גולדסטאר|מכבי|קרלסברג|הייניקן|גינס|טובורג|סטלה ארטואה|בקס|whisky|whiskey|vodka|arak|cognac|brandy|rum|gin|tequila|champagne|wine|beer|liquor|spirits|cocktail|"
+    r"aperol|ouzo|benedictine|carlsberg|captain morgan|johnnie walker|macallan|glenfiddich|chivas|jameson|absolut|smirnoff|bacardi|beefeater|bombay sapphire|cuervo|patron|moet|veuve|perignon|corona|"
+    r"heineken|guinness|tuborg|goldstar|maccabee|baileys|jagermeister|malibu|kahlua|strongbow|chateau|merlot|cabernet|sauvignon|chardonnay|"
+    r"בושם|בשמים|מי בושם|אדט|אדפ|אדק|או דה|eau de|perfume|parfum|cologne|"
+    r"מייק.?אפ|איפור|מסקרה|צללית|שפתון|סומק|אייליינר|קונסילר|פודרה|מוצרי איפור|lipstick|mascara|eyeshadow|foundation|blush|eyeliner|"
+    r"תכשיר|תרופה|מרשם|ויטמין|מולטי.?ויטמין|תוסף תזונה|כמוסות|טבליות|קולגן|מד חום|מד רווי חמצן|"
+    r"טלוויז|טלויז|שואב אבק|מיקסר|בלנדר|נינג.?ה חכם|טוסטר|קומקום|מכונת כביסה|מקרר|מיקרוגל|תנור|מדיח|רמקול|אוזניות|טלפון|מחשב|טאבלט|שעון חכם|מנקה חלונות חשמלי|"
+    r"שמיכה|ציפה|סדין|בגד|חולצה|נעליים|גרביים|טקסטיל|תכשיט|משקפ|צעצוע|לגו|מחברת|ספר\b|עיתון|תיק\b|ארנק|"
+    r"ציוד משרדי|כלי בית|קערה|צלחות|כוסות חד|מחבת|סיר\b|פח פדל|ארונית|ארון\b|שמשיה|מנגל|עגלת קמפינג|כירת גז|סוללות)",
     re.IGNORECASE,
 )
 
