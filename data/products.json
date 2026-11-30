@@ -111,12 +111,14 @@
     "url": "https://www.shufersal.co.il/online/he/search?text=7296073053767",
     "merchant": "שופרסל ONLINE",
     "category": "מבצעי שופרסל",
-    "image": "",
+    "image": "https://images.openfoodfacts.org/images/products/729/607/305/3767/front_en.6.400.jpg",
     "date": "2026-11-29T00:00:00+02:00",
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2027-01-02T02:59:00+02:00",
     "promotion": "5 דפי לזניה 500 גרם -MORINI/PUMINישיר",
-    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0",
+    "image_source": "https://world.openfoodfacts.org/product/7296073053767",
+    "image_license": "CC BY-SA"
   },
   {
     "id": "shufersal-3423470300161-4677530",
@@ -782,6 +784,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290015294591-4675869",
+    "title": "קולגן טרומרין 300 גרם",
+    "price": 204.5,
+    "old_price": 409.0,
+    "discount": 50.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290015294591",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 50% הנחה נייצרס פרו-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7296073374794-4675868",
     "title": "פלסטר פרימיום חום סופט",
     "price": 8.95,
@@ -833,6 +852,57 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290015881876-4675867",
+    "title": "מד רווי חמצן+דופק 1 יח",
+    "price": 100.0,
+    "old_price": 200.0,
+    "discount": 50.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290015881876",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 50% הנחה מד רווי חמצן+דופק 1 יח-ישי",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-4022167652294-4675848",
+    "title": "מד חום IRT6520 בראון",
+    "price": 230.0,
+    "old_price": 460.0,
+    "discount": 50.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=4022167652294",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 50% הנחה מד חום בראון-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-4022167230300-4675847",
+    "title": "מד חום  לאוזן IRT3030",
+    "price": 143.0,
+    "old_price": 286.0,
+    "discount": 50.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=4022167230300",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 50% הנחה מד חום לאוזן -IRT3030ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7350075690235-4675851",
     "title": "מברשת שיניים אולטרה צהוב",
     "price": 11.25,
@@ -847,6 +917,40 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2026-12-01T02:59:00+02:00",
     "promotion": "בי 50% הנחה BRUSH- HUMBLEישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-7290011899615-4675859",
+    "title": "לוטאין קומפלקס 30 כמוסות",
+    "price": 85.5,
+    "old_price": 171.0,
+    "discount": 50.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290011899615",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 50% הנחה לוטאין קומפלקס 30 כמוסו-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-7290103087432-4675864",
+    "title": "דיטוקס טבליות 60 טבליות",
+    "price": 74.0,
+    "old_price": 148.0,
+    "discount": 50.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290103087432",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 50% הנחה דיטוקס טבליות 60 טבליות-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -1122,6 +1226,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-33984020580-4686356",
+    "title": "אומגה 3 \"950\" 100 כמוסות",
+    "price": 139.9,
+    "old_price": 262.9,
+    "discount": 46.8,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=33984020580",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 139.90 אומגה 3 \"950\" 100 כמוסות-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-888066000079-4677665",
     "title": "טום פורדblake orchid 100",
     "price": 429.0,
@@ -1309,6 +1430,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290012760266-4686358",
+    "title": "ויטמין D1000 20מל",
+    "price": 29.9,
+    "old_price": 53.9,
+    "discount": 44.5,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290012760266",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 29.90 ויטמין D1000 20מל-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-3274872372153-4678363",
     "title": "לאינטדריט גיבנשי 80 מ\"ל",
     "price": 320.0,
@@ -1493,6 +1631,23 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2026-12-01T02:59:00+02:00",
     "promotion": "בי 466 טום פורד ולווט אורכי100מ-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-33984505001-4686355",
+    "title": "סולגאר מס 7 30+7 כמוסות",
+    "price": 99.9,
+    "old_price": 171.9,
+    "discount": 41.9,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=33984505001",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 99.90 נאמבר 7 30 כמוסות-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -1717,6 +1872,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-3600542626750-4675676",
+    "title": "מיסט ספריי ויטמין סי75מל",
+    "price": 39.9,
+    "old_price": 65.9,
+    "discount": 39.5,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=3600542626750",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 39.90 מיסט ספריי ויטמין סי75מל-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-3346130013495-4678252",
     "title": "טר דה הרמס פיור גבר75 מל",
     "price": 304.0,
@@ -1782,6 +1954,23 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2026-12-01T02:59:00+02:00",
     "promotion": "בי 24.90 מוס ניקוי 150 מ\"ל-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-7290013142146-4686334",
+    "title": "ויטמין D1000 טיפות15מל",
+    "price": 24.9,
+    "old_price": 40.9,
+    "discount": 39.1,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290013142146",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 24.90 ויטמין D1000 טיפות15מל-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -2020,6 +2209,23 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2026-12-01T02:59:00+02:00",
     "promotion": "בי 59.90 פרוביוטיק פמינה-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-7290015765985-4686347",
+    "title": "סידרל F30 ברזל 30כמוסות",
+    "price": 94.9,
+    "old_price": 151.9,
+    "discount": 37.5,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290015765985",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 94.90 סידרל F30 ברזל 30כמוסות-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -3434,6 +3640,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-3600542538022-4675679",
+    "title": "קרם עיניים ויטמין סי 15מ",
+    "price": 49.9,
+    "old_price": 68.9,
+    "discount": 27.6,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=3600542538022",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 49.90 קרם עיניים ויטמין סי 15מ-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-3600542658461-4675677",
     "title": "וונדר טינט מדיום 40מ\"ל",
     "price": 49.9,
@@ -3584,6 +3807,23 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2026-12-01T02:59:00+02:00",
     "promotion": "בי 428 בורן אין רומא גרין א100מ-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-3600542449656-4675678",
+    "title": "קרם SPF25 ויטמין סי50מ\"ל",
+    "price": 49.9,
+    "old_price": 67.9,
+    "discount": 26.5,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=3600542449656",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 49.90 קרם SPF25 ויטמין סי50מ\"ל-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -4777,6 +5017,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290110476441-4687257",
+    "title": "מארז 10סטים 12 סוללות AA",
+    "price": 99.0,
+    "old_price": 129.0,
+    "discount": 23.3,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290110476441",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-03T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-05T02:59:00+02:00",
+    "promotion": "99 מארז 10סטים 12 סוללות -AAישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7296073270157-4721343",
     "title": "לקט הכפר (ק)",
     "price": 9.9,
@@ -5389,6 +5646,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290014065833-4676029",
+    "title": "ספרוקס 30 כמוסות",
+    "price": 104.9,
+    "old_price": 132.0,
+    "discount": 20.5,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290014065833",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 104.90 ספרוקס 30 כמוסות-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7290106297531-4677838",
     "title": "ICON VANILLA BLACK לאשה",
     "price": 227.0,
@@ -5882,6 +6156,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-5012251013536-4675739",
+    "title": "רטיות לעיניים+ ויטמין6יח",
+    "price": 24.9,
+    "old_price": 30.9,
+    "discount": 19.4,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=5012251013536",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 24.90 רטיות לעיניים+ ויטמין6יח-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7290117497258-4677845",
     "title": "אייקון מאסק אויל שמן30מל",
     "price": 185.0,
@@ -6015,6 +6306,23 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2027-01-02T02:59:00+02:00",
     "promotion": "8.90 שקדי מרק בשקית אסם 400 גרם-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-7290016417012-4686269",
+    "title": "אקוסאפ ויטמין Cליפוזומלי",
+    "price": 169.9,
+    "old_price": 207.9,
+    "discount": 18.3,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290016417012",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 169.90 אקוסאפ ויטמין cליפוזומלי-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -7106,6 +7414,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290014126428-4707029",
+    "title": "טבליות סטיביה 150 יחידות",
+    "price": 29.9,
+    "old_price": 34.9,
+    "discount": 14.3,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290014126428",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-29T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2027-01-02T02:59:00+02:00",
+    "promotion": "29.90 טבליות סטיביה 150 יחידות-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7290012208768-4701475",
     "title": "וופל בלגי ללא גלוטן 250ג",
     "price": 29.9,
@@ -7188,6 +7513,23 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2026-12-01T02:59:00+02:00",
     "promotion": "בי 259 וונילה דרופ א.ד.פ 100 מל-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
+    "id": "shufersal-7290016417043-4675910",
+    "title": "ויטמין D3 ליפוזומאלי60מל",
+    "price": 104.9,
+    "old_price": 122.0,
+    "discount": 14.0,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290016417043",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 104.90 ויטמין D3 ליפוזומאלי60מל-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
@@ -7752,23 +8094,6 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
-    "id": "shufersal-7290018071670-4703072",
-    "title": "צלחת מתכל23ס קנה סוכר67י",
-    "price": 29.9,
-    "old_price": 33.9,
-    "discount": 11.8,
-    "currency": "ILS",
-    "url": "https://www.shufersal.co.il/online/he/search?text=7290018071670",
-    "merchant": "שופרסל ONLINE",
-    "category": "מבצעי שופרסל",
-    "image": "",
-    "date": "2026-11-29T00:00:00+02:00",
-    "updated_at": "2026-11-30T03:40:00+02:00",
-    "promo_end": "2027-01-02T02:59:00+02:00",
-    "promotion": "29.90 צלחת מתכל23ס קנה סוכר67י-ישיר",
-    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
-  },
-  {
     "id": "shufersal-7290119770298-4703145",
     "title": "מים עין גדי 750*6 מ\"ל",
     "price": 14.9,
@@ -8092,6 +8417,23 @@
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
+    "id": "shufersal-7290008612494-4675970",
+    "title": "מד חום לאוזן אינפרא רד",
+    "price": 109.0,
+    "old_price": 122.0,
+    "discount": 10.7,
+    "currency": "ILS",
+    "url": "https://www.shufersal.co.il/online/he/search?text=7290008612494",
+    "merchant": "שופרסל ONLINE",
+    "category": "מבצעי שופרסל",
+    "image": "",
+    "date": "2026-11-02T00:00:00+02:00",
+    "updated_at": "2026-11-30T03:40:00+02:00",
+    "promo_end": "2026-12-01T02:59:00+02:00",
+    "promotion": "בי 109 מד חום לאוזן אינפרא רד-ישיר",
+    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
+  },
+  {
     "id": "shufersal-7290000238029-4702899",
     "title": "בצק עלים מרודד1ק מעדנות",
     "price": 21.9,
@@ -8293,23 +8635,6 @@
     "updated_at": "2026-11-30T03:40:00+02:00",
     "promo_end": "2027-01-02T02:59:00+02:00",
     "promotion": "26.90 ספריי לשיער 400 מ\"ל-ישיר",
-    "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
-  },
-  {
-    "id": "shufersal-7290017088891-4699463",
-    "title": "מכנסונים סופט אול נייט M",
-    "price": 64.9,
-    "old_price": 71.9,
-    "discount": 9.7,
-    "currency": "ILS",
-    "url": "https://www.shufersal.co.il/online/he/search?text=7290017088891",
-    "merchant": "שופרסל ONLINE",
-    "category": "מבצעי שופרסל",
-    "image": "",
-    "date": "2026-11-18T00:00:00+02:00",
-    "updated_at": "2026-11-30T03:40:00+02:00",
-    "promo_end": "2026-12-01T02:59:00+02:00",
-    "promotion": "בי 64.90 נועם סופט אול נייט 15 יחיד-ישיר",
     "source": "https://prices.shufersal.co.il/FileObject/UpdateCategory?catID=4&storeId=0"
   },
   {
